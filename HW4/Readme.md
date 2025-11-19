@@ -1,2 +1,2 @@
-> 'F_E_matrices.ipynb' file runs the compute for the matrices <br>
-> Result(F, E matrices for pairwise matches) is saved in 'checkpoint1_report.txt' <br>
+> 'main.ipynb' is the sfm pipline execution. <br>
+> To acquire camera intrinsics Colmap database 'database.db' is been used <br>
